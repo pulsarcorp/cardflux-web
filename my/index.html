@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-PT" data-root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>My CardFlux</title>
+    <meta name="description" content="CardFlux: faz scan das tuas cartas de coleção, vê quanto valem e completa sets. App para iPhone e Android." />
+    <meta name="theme-color" content="#F2F4F7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0D0F13" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="alternate icon" href="../favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <script>
+      // Antes de pintar: tema (escolha guardada ou o do sistema) e língua, para não piscar.
+      (function () {
+        var d = document.documentElement;
+        try {
+          var t = localStorage.getItem("cardflux.site.theme");
+          if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          d.dataset.theme = t;
+        } catch (e) { d.dataset.theme = "light"; }
+      })();
+    </script>
+    <script type="module" crossorigin src="../assets/my-DDPd-p0B.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/ui-B6f7bLV-.js">
+    <link rel="stylesheet" crossorigin href="../assets/ui-C0lgPzBk.css">
+    <link rel="stylesheet" crossorigin href="../assets/my-BRbOOkIN.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>CardFlux: a app para colecionadores de cartas, para iPhone e Android. Ativa o JavaScript para veres o site.</noscript>
+  </body>
+</html>

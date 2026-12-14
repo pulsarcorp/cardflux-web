@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Cardflux">
+<title>Cardflux</title>
+<rect id="background" width="64" height="64" fill="#E2F5FC"/>
+<g id="scanner" transform="translate(8.0 7.4561) scale(0.06798867)">
+<path id="scanner-corner-1" fill="#0027B8" fill-rule="evenodd" d="M0,195 0,55 28,55 28,28 55,28 55,0 213,0 213,56 86,56 86,84 60,84 60,195Z"/>
+<path id="scanner-corner-2" fill="#0027B8" fill-rule="evenodd" d="M706,195 706,55 678,55 678,28 651,28 651,0 493,0 493,56 620,56 620,84 646,84 646,195Z"/>
+<path id="scanner-corner-3" fill="#0027B8" fill-rule="evenodd" d="M0,527 0,667 28,667 28,694 55,694 55,722 213,722 213,666 86,666 86,638 60,638 60,527Z"/>
+<path id="scanner-corner-4" fill="#0027B8" fill-rule="evenodd" d="M706,527 706,667 678,667 678,694 651,694 651,722 493,722 493,666 620,666 620,638 646,638 646,527Z"/>
+<path id="card-outline" fill="#0027B8" fill-rule="evenodd" d="M230,130 476,130 476,155 501,155 501,180 528,180 528,544 501,544 501,569 476,569 476,594 230,594 230,569 205,569 205,544 178,544 178,180 205,180 205,155 230,155ZM260,164 446,164 446,187 470,187 470,210 492,210 492,514 470,514 470,537 446,537 446,560 260,560 260,537 236,537 236,514 214,514 214,210 236,210 236,187 260,187Z"/>
+<path id="scan-beam" fill="#00F6FC" fill-rule="evenodd" d="M0,342 706,342 706,383 0,383Z"/>
+</g>
+</svg>
