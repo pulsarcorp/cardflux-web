@@ -1,1 +1,0 @@
-import{z as e}from"./ui-Ce8zzlZZ.js";var t=e();function n({label:e,value:n,className:r=``}){return(0,t.jsxs)(`span`,{className:`price-tag ${r}`,children:[(0,t.jsx)(`span`,{className:`price-tag-label`,children:e}),(0,t.jsx)(`b`,{className:`price-tag-value num`,children:n})]})}export{n as t};
