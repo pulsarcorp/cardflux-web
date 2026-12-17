@@ -1,1 +1,0 @@
-var e=`https://cardflux-production.up.railway.app/app/login`,t=`https://cardflux-production.up.railway.app/app/register`;export{t as n,e as t};

@@ -1,0 +1,1 @@
+var e=`https://cardflux-production.up.railway.app/my/`,t=`https://cardflux-production.up.railway.app/my/?criar`;export{t as n,e as t};
