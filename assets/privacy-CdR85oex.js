@@ -1,1 +1,0 @@
-import{L as e,z as t}from"./ui-CNXkLYxw.js";import"./App-DRewm4cM.js";import{t as n}from"./Legal-zyqp3GMo.js";var r=t();e(()=>(0,r.jsx)(n,{page:`privacy`}),`meta.privacy`);
